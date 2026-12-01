@@ -13,13 +13,18 @@ def operation_valid():
     return False
   else:
     return True
-
-def encrypt(original_text, shift_amount):
-  word_encrypt = ''
   
+def caesar(original_text, shift_amount, direction):
+  word_encrypt = ''
+    
   for letter in original_text:
     index = alphabet.index(letter)
-    new_index = index + shift_amount
+    
+    if direction == 'encode':
+      new_index = index + shift_amount
+    else:
+      new_index = index - shift_amount
+    
     new_index %= len(alphabet)
     word_encrypt += alphabet[new_index]
   
@@ -29,4 +34,4 @@ if operation_valid():
   user_message = input("Digite o texto desejado: \n").lower()
   shift_number = int(input("Quantas letras quer para contar? \n"))
 
-  print(encrypt(user_message, shift_number))
+  print(caesar(user_message, shift_number, operation))
