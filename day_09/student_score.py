@@ -1,0 +1,33 @@
+#This is the scoring criteria: 
+
+# - Scores 91 - 100: Grade = "Outstanding" 
+
+# - Scores 81 - 90: Grade = "Exceeds Expectations" 
+
+# - Scores 71 - 80: Grade = "Acceptable"
+
+# - Scores 70 or lower: Grade = "Fail" 
+
+student_scores = {
+  'Harry': 88,
+  'Ron': 78,
+  'Hermione': 95,
+  'Draco': 75,
+  'Neville': 60
+}
+
+student_grades = {}
+
+for key in student_scores:
+  score = student_scores[key]
+  print(score)
+  if score >= 91:
+    student_grades[key] = "Outstanding"
+  elif score >= 81:
+    student_grades[key] = "Exceeds Expectations"
+  elif score >= 71:
+    student_grades[key] = "Acceptable"
+  else:
+    student_grades[key] = "Fail"
+      
+print(student_grades)
