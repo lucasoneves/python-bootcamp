@@ -1,5 +1,5 @@
 import random
-
+"""Refatorar código no futuro"""
 welcome = "Welcome to the Number Guessing Game! \nI'm thinking of a number between 1 and 100."
 game_over = False
 cpu_number = random.randint(1, 100)
